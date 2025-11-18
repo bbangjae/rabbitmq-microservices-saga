@@ -1,4 +1,4 @@
-package com.market.order;
+package com.market.order.simple;
 
 import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.GetMapping;
